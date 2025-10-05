@@ -1,0 +1,66 @@
+<!-- Typeform Integration Alternative -->
+<!-- Replace the existing form section with this Typeform embed -->
+
+<section class="partnership-form">
+    <div class="container">
+        <div class="form-content">
+            <div class="form-text">
+                <h2 class="section-title">Join the Movement Today</h2>
+                <p>While the full portal is in development, you can begin your partnership now. Fill out our interactive form below to express your interest.</p>
+            </div>
+            
+            <!-- Typeform Embed -->
+            <div class="typeform-container">
+                <!-- Replace YOUR_TYPEFORM_ID with actual Typeform ID -->
+                <div data-tf-live="YOUR_TYPEFORM_ID"></div>
+                <script src="//embed.typeform.com/next/embed.js"></script>
+            </div>
+            
+            <!-- Alternative: Typeform popup button -->
+            <!--
+            <div class="typeform-button-container">
+                <button class="cta-button primary" data-tf-popup="YOUR_TYPEFORM_ID" data-tf-opacity="50">
+                    Start Partnership Application
+                </button>
+                <script src="//embed.typeform.com/next/embed.js"></script>
+            </div>
+            -->
+        </div>
+    </div>
+</section>
+
+<style>
+.typeform-container {
+    height: 600px;
+    margin-top: 2rem;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+}
+
+.typeform-button-container {
+    text-align: center;
+    margin-top: 2rem;
+}
+
+@media (max-width: 768px) {
+    .typeform-container {
+        height: 500px;
+        margin-top: 1.5rem;
+    }
+}
+</style>
+
+<!-- 
+Typeform Setup Instructions:
+1. Go to typeform.com and create account
+2. Create new form with questions:
+   - Full Name (text)
+   - Email (email)
+   - Country (dropdown)
+   - Partnership Type (multiple choice)
+   - Message (long text)
+3. In Share settings, get embed code
+4. Replace YOUR_TYPEFORM_ID with your actual form ID
+5. Set up email notifications in Typeform settings
+-->

@@ -1,0 +1,213 @@
+/* Mobile-First CSS Enhancements */
+
+/* iOS-specific optimizations */
+@supports (-webkit-touch-callout: none) {
+    .hero {
+        -webkit-overflow-scrolling: touch;
+    }
+    
+    input, textarea {
+        -webkit-appearance: none;
+        border-radius: 0;
+    }
+    
+    .cta-button, .learn-more-btn {
+        -webkit-tap-highlight-color: transparent;
+        -webkit-touch-callout: none;
+        -webkit-user-select: none;
+    }
+}
+
+/* Android-specific optimizations */
+@media screen and (-webkit-min-device-pixel-ratio: 1) {
+    .modal {
+        transform: translateZ(0);
+        -webkit-transform: translateZ(0);
+    }
+}
+
+/* High DPI displays */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    .hero-title, .section-title {
+        text-rendering: optimizeLegibility;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+}
+
+/* Landscape mobile optimizations */
+@media screen and (orientation: landscape) and (max-height: 600px) {
+    .hero {
+        height: 90vh;
+        padding-top: 60px;
+    }
+    
+    .hero-title {
+        font-size: 2rem;
+        margin-bottom: 1rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 0.9rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    nav {
+        height: 60px;
+    }
+    
+    .nav-links.mobile-active {
+        padding-top: 60px;
+    }
+}
+
+/* Focus improvements for accessibility */
+@media (pointer: coarse) {
+    .cta-button:focus,
+    .learn-more-btn:focus,
+    .nav-link:focus {
+        outline: 3px solid var(--divine-gold);
+        outline-offset: 2px;
+    }
+    
+    /* Larger touch targets */
+    .modal-close {
+        min-width: 48px;
+        min-height: 48px;
+    }
+    
+    .social-link {
+        min-width: 44px;
+        min-height: 44px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+}
+
+/* Reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* Dark mode optimizations for mobile */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --background-overlay: rgba(0, 0, 0, 0.3);
+    }
+    
+    .hero::before {
+        background: linear-gradient(135deg, var(--background-overlay), var(--background-overlay));
+    }
+}
+
+/* Improved scrolling performance */
+.pillars-timeline,
+.story-path,
+.registration-timeline {
+    -webkit-overflow-scrolling: touch;
+    scroll-behavior: smooth;
+}
+
+/* Enhanced form styling for mobile */
+@media (max-width: 768px) {
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    textarea,
+    select {
+        min-height: 48px;
+        padding: 12px 16px;
+        font-size: 16px; /* Prevents zoom on iOS */
+        border-radius: 8px;
+        border: 2px solid rgba(139, 90, 150, 0.2);
+        background: white;
+        width: 100%;
+        box-sizing: border-box;
+        -webkit-appearance: none;
+        appearance: none;
+    }
+    
+    input[type="text"]:focus,
+    input[type="email"]:focus,
+    input[type="tel"]:focus,
+    textarea:focus {
+        border-color: var(--royal-purple);
+        outline: none;
+        box-shadow: 0 0 0 3px rgba(139, 90, 150, 0.1);
+    }
+    
+    textarea {
+        min-height: 120px;
+        resize: vertical;
+    }
+    
+    /* Custom select styling */
+    select {
+        background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%238B5A96' viewBox='0 0 16 16'%3E%3Cpath d='M8 11L3 6h10l-5 5z'/%3E%3C/svg%3E");
+        background-repeat: no-repeat;
+        background-position: right 12px center;
+        background-size: 16px;
+        padding-right: 40px;
+    }
+}
+
+/* Loading states */
+.loading {
+    opacity: 0.7;
+    pointer-events: none;
+}
+
+/* Smooth image loading */
+img {
+    will-change: opacity;
+}
+
+/* Performance optimizations */
+.hero,
+.modal,
+.nav-links.mobile-active {
+    will-change: transform, opacity;
+}
+
+/* Safari-specific fixes */
+@media screen and (-webkit-min-device-pixel-ratio: 0) {
+    .hero {
+        -webkit-background-size: cover;
+    }
+}
+
+/* Foldable device support */
+@media (spanning: single-fold-vertical) {
+    .container {
+        max-width: none;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 2rem;
+    }
+}
+
+/* Print styles for mobile */
+@media print {
+    .mobile-menu-toggle,
+    .nav-links,
+    .footer-banner {
+        display: none !important;
+    }
+    
+    .hero {
+        height: auto !important;
+        background: none !important;
+    }
+    
+    .hero-title {
+        color: black !important;
+    }
+}

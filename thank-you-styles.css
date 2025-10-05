@@ -1,0 +1,217 @@
+/* Thank You Page Styles */
+.thank-you-section {
+    padding: 8rem 0 6rem;
+    background: linear-gradient(135deg, var(--sanctuary-ivory) 0%, rgba(139, 90, 150, 0.05) 100%);
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+}
+
+.thank-you-content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.success-icon {
+    margin-bottom: 2rem;
+}
+
+.checkmark-circle {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--royal-purple), var(--divine-gold));
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: scaleIn 0.6s ease-out;
+}
+
+.checkmark {
+    font-size: 3rem;
+    color: white;
+    font-weight: bold;
+    animation: checkmarkPop 0.6s ease-out 0.3s both;
+}
+
+@keyframes scaleIn {
+    from {
+        transform: scale(0);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes checkmarkPop {
+    from {
+        transform: scale(0);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.thank-you-title {
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    color: var(--royal-purple);
+    margin-bottom: 2rem;
+    font-weight: 600;
+}
+
+.thank-you-message {
+    margin-bottom: 3rem;
+}
+
+.thank-you-message .lead {
+    font-size: 1.3rem;
+    color: var(--text-charcoal);
+    margin-bottom: 3rem;
+    line-height: 1.6;
+}
+
+.next-steps {
+    background: white;
+    padding: 3rem;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+    margin-bottom: 3rem;
+}
+
+.next-steps h3 {
+    color: var(--royal-purple);
+    margin-bottom: 2rem;
+    font-size: 1.5rem;
+}
+
+.steps-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.step {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.step-number {
+    width: 40px;
+    height: 40px;
+    background: var(--divine-gold);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    flex-shrink: 0;
+}
+
+.step-content h4 {
+    color: var(--royal-purple);
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.step-content p {
+    color: var(--text-charcoal);
+    line-height: 1.5;
+}
+
+.contact-info {
+    background: rgba(139, 90, 150, 0.05);
+    padding: 2rem;
+    border-radius: 12px;
+    border-left: 4px solid var(--royal-purple);
+}
+
+.contact-info a {
+    color: var(--royal-purple);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.contact-info a:hover {
+    color: var(--divine-gold);
+}
+
+.action-buttons {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.cta-button.secondary {
+    background: transparent;
+    color: var(--royal-purple);
+    border: 2px solid var(--royal-purple);
+}
+
+.cta-button.secondary:hover {
+    background: var(--royal-purple);
+    color: white;
+}
+
+/* Mobile Responsive for Thank You Page */
+@media (max-width: 768px) {
+    .thank-you-section {
+        padding: 6rem 0 4rem;
+    }
+    
+    .checkmark-circle {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .checkmark {
+        font-size: 2rem;
+    }
+    
+    .thank-you-title {
+        font-size: 2.2rem;
+    }
+    
+    .thank-you-message .lead {
+        font-size: 1.1rem;
+    }
+    
+    .next-steps {
+        padding: 2rem;
+        margin: 0 1rem 2rem;
+    }
+    
+    .steps-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .step {
+        text-align: left;
+    }
+    
+    .contact-info {
+        margin: 0 1rem;
+        padding: 1.5rem;
+    }
+    
+    .action-buttons {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+    
+    .cta-button {
+        width: 100%;
+        max-width: 300px;
+    }
+}

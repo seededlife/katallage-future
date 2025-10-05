@@ -1,0 +1,75 @@
+<!-- Google Forms Integration -->
+<!-- This is the simplest free option that integrates with your Gmail -->
+
+<!-- Setup Instructions:
+1. Go to forms.google.com
+2. Create new form with these questions:
+   - Full Name (Short answer)
+   - Email Address (Short answer, email validation)
+   - Country (Short answer or dropdown)
+   - Partnership Type (Multiple choice: Monthly Pledge, One-Time Gift, Both)
+   - Message (Paragraph)
+3. In Settings > Responses:
+   - Turn on "Collect email addresses"
+   - Turn on "Get email notifications for new responses"
+4. Click Send > Embed HTML
+5. Copy the iframe code and replace below
+-->
+
+<section class="partnership-form">
+    <div class="container">
+        <div class="form-content">
+            <div class="form-text">
+                <h2 class="section-title">Join the Movement Today</h2>
+                <p>Fill out our partnership form below. You'll receive email confirmation and our team will contact you within 24 hours.</p>
+            </div>
+            
+            <!-- Google Forms Embed -->
+            <div class="google-form-container">
+                <!-- Replace this iframe src with your actual Google Form embed URL -->
+                <iframe 
+                    src="https://docs.google.com/forms/d/e/YOUR_GOOGLE_FORM_ID/viewform?embedded=true" 
+                    width="100%" 
+                    height="600" 
+                    frameborder="0" 
+                    marginheight="0" 
+                    marginwidth="0">
+                    Loading…
+                </iframe>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+.google-form-container {
+    margin-top: 2rem;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+    background: white;
+}
+
+.google-form-container iframe {
+    border-radius: 12px;
+}
+
+@media (max-width: 768px) {
+    .google-form-container iframe {
+        height: 700px; /* Taller on mobile for better scrolling */
+    }
+}
+</style>
+
+<!-- 
+Alternative: Google Forms Link Button
+If you prefer a button that opens the form in new tab:
+
+<div class="google-form-button">
+    <a href="https://docs.google.com/forms/d/e/YOUR_GOOGLE_FORM_ID/viewform" 
+       target="_blank" 
+       class="cta-button primary">
+        Complete Partnership Application →
+    </a>
+</div>
+-->

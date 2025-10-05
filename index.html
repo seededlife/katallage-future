@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=yes, minimum-scale=1.0, maximum-scale=5.0">
+    <meta name="format-detection" content="telephone=yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="theme-color" content="#8B5A96">
+    <title>Katallage Christian Network - The Kingdom Has Come Near</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="mobile-enhancements.css">
+    <link rel="stylesheet" href="https://unpkg.com/lucide@latest/dist/umd/lucide.js">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <div class="logo">
+                    <div class="crown-icon">👑</div>
+                    <span class="logo-text">KATALLAGE</span>
+                </div>
+            </div>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="vision.html" class="nav-link">The Vision</a>
+                <a href="story.html" class="nav-link">Our Story</a>
+                <a href="partnership.html" class="nav-link">Partnership</a>
+                <a href="future.html" class="nav-link">The Future</a>
+            </div>
+            <div class="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-background">
+                <div class="particles"></div>
+            </div>
+            <div class="hero-content">
+                <h1 class="hero-title">The Kingdom Has Come Near.</h1>
+                <p class="hero-subtitle">Join a global movement reconciling all things to Christ through media, technology, and community.</p>
+                <button class="cta-button primary" onclick="scrollToSection('mission')">Discover the Vision</button>
+            </div>
+        </section>
+
+        <!-- Mission Statement Section -->
+        <section id="mission" class="mission-section">
+            <div class="container">
+                <div class="rotating-crown">
+                    <div class="crown-3d">👑</div>
+                </div>
+                <h2 class="section-title">Our Apostolic Assignment</h2>
+                <p class="mission-text">
+                    The Katallage Christian Network is an international ministry dedicated to proclaiming the Gospel of the Kingdom to all generations. We are building an integrated ecosystem—rooted in Italy but designed for the world—to equip the saints, reach the lost, and glorify our King. Our foundation is the message of <em>Katallage</em> (Greek for reconciliation), and our goal is to see God's will be done on earth as it is in heaven.
+                </p>
+            </div>
+        </section>
+
+        <!-- Seven Theological Pillars Section -->
+        <section class="pillars-section">
+            <div class="container">
+                <h2 class="section-title">The Seven Theological Pillars</h2>
+                <div class="pillars-timeline">
+                    <div class="pillar-card" data-pillar="1">
+                        <div class="pillar-number">I</div>
+                        <h3 class="pillar-title">Original Identity</h3>
+                        <p class="pillar-core-truth">Humanity created as God's royal representatives</p>
+                        <button class="learn-more-btn" onclick="openModal('pillar1')">Learn More</button>
+                    </div>
+                    <div class="pillar-card" data-pillar="2">
+                        <div class="pillar-number">II</div>
+                        <h3 class="pillar-title">Lost Identity</h3>
+                        <p class="pillar-core-truth">The Fall as an act of high treason</p>
+                        <button class="learn-more-btn" onclick="openModal('pillar2')">Learn More</button>
+                    </div>
+                    <div class="pillar-card" data-pillar="3">
+                        <div class="pillar-number">III</div>
+                        <h3 class="pillar-title">Promised Identity</h3>
+                        <p class="pillar-core-truth">God's immediate promise of future victory</p>
+                        <button class="learn-more-btn" onclick="openModal('pillar3')">Learn More</button>
+                    </div>
+                    <div class="pillar-card" data-pillar="4">
+                        <div class="pillar-number">IV</div>
+                        <h3 class="pillar-title">Demonstrated Identity</h3>
+                        <p class="pillar-core-truth">Jesus' miracles as kingdom demonstrations</p>
+                        <button class="learn-more-btn" onclick="openModal('pillar4')">Learn More</button>
+                    </div>
+                    <div class="pillar-card" data-pillar="5">
+                        <div class="pillar-number">V</div>
+                        <h3 class="pillar-title">Purchased Identity</h3>
+                        <p class="pillar-core-truth">The Cross as the ultimate act of Katallage</p>
+                        <button class="learn-more-btn" onclick="openModal('pillar5')">Learn More</button>
+                    </div>
+                    <div class="pillar-card" data-pillar="6">
+                        <div class="pillar-number">VI</div>
+                        <h3 class="pillar-title">Proclaimed Identity</h3>
+                        <p class="pillar-core-truth">The Church as kingdom ambassadors</p>
+                        <button class="learn-more-btn" onclick="openModal('pillar6')">Learn More</button>
+                    </div>
+                    <div class="pillar-card" data-pillar="7">
+                        <div class="pillar-number">VII</div>
+                        <h3 class="pillar-title">Perfected Identity</h3>
+                        <p class="pillar-core-truth">The Son's return as conquering King</p>
+                        <button class="learn-more-btn" onclick="openModal('pillar7')">Learn More</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Four Structural Pillars Section -->
+        <section class="structural-pillars">
+            <div class="container">
+                <h2 class="section-title">The Four Structural Pillars</h2>
+                <div class="structural-grid">
+                    <div class="structural-card">
+                        <div class="card-image">
+                            <div class="placeholder-image">📖</div>
+                        </div>
+                        <div class="card-overlay">
+                            <h3>Kingdom Identity Bible (KIB)</h3>
+                            <p>A comprehensive study Bible centered on the Gospel of the Kingdom</p>
+                            <a href="vision.html" class="card-cta">Explore the Vision →</a>
+                        </div>
+                    </div>
+                    <div class="structural-card">
+                        <div class="card-image">
+                            <div class="placeholder-image">🎓</div>
+                        </div>
+                        <div class="card-overlay">
+                            <h3>Kingdom Accounting Standards Act (KASA)</h3>
+                            <p>Ethical framework for financial governance and biblical stewardship</p>
+                            <a href="vision.html" class="card-cta">Explore the Vision →</a>
+                        </div>
+                    </div>
+                    <div class="structural-card">
+                        <div class="card-image">
+                            <div class="placeholder-image">📱</div>
+                        </div>
+                        <div class="card-overlay">
+                            <h3>Heritage78 Digital Ecosystem</h3>
+                            <p>Family-oriented digital platform integrating community and discipleship</p>
+                            <a href="vision.html" class="card-cta">Explore the Vision →</a>
+                        </div>
+                    </div>
+                    <div class="structural-card">
+                        <div class="card-image">
+                            <div class="placeholder-image">🎬</div>
+                        </div>
+                        <div class="card-overlay">
+                            <h3>Kingdom Media & Outreach</h3>
+                            <p>Creative and missional arm translating kingdom message through culture</p>
+                            <a href="vision.html" class="card-cta">Explore the Vision →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Future Section -->
+        <section class="future-section">
+            <div class="container">
+                <div class="future-content">
+                    <div class="phone-mockup">
+                        <div class="phone">
+                            <div class="screen">
+                                <div class="app-interface">
+                                    <div class="app-header">Katallage Portal</div>
+                                    <div class="app-features">
+                                        <div class="feature">📊 Dashboard</div>
+                                        <div class="feature">🤖 AI Assistant</div>
+                                        <div class="feature">🙏 Prayer Hub</div>
+                                        <div class="feature">📚 Content Library</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="future-text">
+                        <h2 class="section-title">A Digital Embassy for the Kingdom.</h2>
+                        <p>We are building a comprehensive Partner Portal and a generational discipleship app. This will be the central hub for community, growth, and direct access to all Katallage content.</p>
+                        <a href="future.html" class="cta-button secondary">See the Features</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-logo">
+                    <div class="logo">
+                        <div class="crown-icon">👑</div>
+                        <span class="logo-text">KATALLAGE</span>
+                    </div>
+                </div>
+                <div class="footer-scripture">
+                    <p>"All this is from God, who reconciled us to himself through Christ and gave us the ministry of reconciliation."</p>
+                    <cite>— 2 Corinthians 5:18-19</cite>
+                </div>
+            </div>
+            <div class="footer-middle">
+                <div class="footer-nav">
+                    <a href="index.html">Home</a>
+                    <a href="vision.html">The Vision</a>
+                    <a href="story.html">Our Story</a>
+                    <a href="partnership.html">Partnership</a>
+                    <a href="future.html">The Future</a>
+                </div>
+                <div class="social-links">
+                    <a href="#" class="social-link">📘</a>
+                    <a href="#" class="social-link">📷</a>
+                    <a href="#" class="social-link">📺</a>
+                    <a href="#" class="social-link">🐦</a>
+                </div>
+                <div class="footer-legal">
+                    <p>© 2025 Katallage Christian Network. All rights reserved.</p>
+                </div>
+            </div>
+            <div class="footer-banner">
+                <p><strong>Full Partner Portal & Heritage78 App Launching January 2026</strong></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals for Theological Pillars -->
+    <div id="modal-overlay" class="modal-overlay" onclick="closeModal()">
+        <div class="modal" onclick="event.stopPropagation()">
+            <button class="modal-close" onclick="closeModal()">×</button>
+            <div id="modal-content" class="modal-content">
+                <!-- Content will be populated by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="mobile.js"></script>
+</body>
+</html>

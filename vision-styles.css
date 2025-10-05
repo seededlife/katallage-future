@@ -1,0 +1,366 @@
+/* Vision Page Specific Styles */
+
+.vision-hero {
+    height: 60vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--white);
+    overflow: hidden;
+    margin-top: 80px;
+}
+
+.temple-interior {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, var(--primary-purple) 0%, var(--secondary-blue) 50%, var(--accent-gold) 100%);
+    opacity: 0.9;
+}
+
+.temple-interior::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: 
+        linear-gradient(45deg, transparent 40%, rgba(212, 175, 55, 0.1) 50%, transparent 60%),
+        radial-gradient(circle at 30% 70%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 70% 30%, rgba(255, 255, 255, 0.1) 0%, transparent 50%);
+}
+
+/* Pillar Detail Sections */
+.pillar-detail {
+    padding: 6rem 0;
+    background: var(--white);
+}
+
+.pillar-detail.alternate {
+    background: var(--background-ivory);
+}
+
+.pillar-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.pillar-detail.alternate .pillar-content {
+    grid-template-columns: 1fr 1fr;
+}
+
+.pillar-image {
+    text-align: center;
+    position: relative;
+}
+
+.pillar-visual {
+    font-size: 8rem;
+    background: linear-gradient(135deg, var(--primary-purple), var(--secondary-blue));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.2));
+    animation: pulse 3s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+}
+
+.pillar-title {
+    font-size: 2.5rem;
+    color: var(--primary-purple);
+    margin-bottom: 2rem;
+    border-bottom: 3px solid var(--accent-gold);
+    padding-bottom: 1rem;
+}
+
+.pillar-section {
+    margin-bottom: 2rem;
+}
+
+.pillar-section h3 {
+    font-size: 1.5rem;
+    color: var(--accent-gold);
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.pillar-section p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: var(--text-charcoal);
+    margin-bottom: 1rem;
+}
+
+.pillar-section ul {
+    margin-left: 1.5rem;
+}
+
+.pillar-section li {
+    margin-bottom: 0.8rem;
+    color: var(--text-charcoal);
+    line-height: 1.6;
+}
+
+.pillar-section li::marker {
+    color: var(--accent-gold);
+}
+
+.status-badge {
+    display: inline-block;
+    background: var(--accent-gold);
+    color: var(--white);
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 1rem;
+}
+
+/* Brand Identity Section */
+.brand-identity {
+    padding: 6rem 0;
+    background: var(--text-charcoal);
+    color: var(--white);
+}
+
+.brand-identity .section-title {
+    color: var(--accent-gold);
+}
+
+.brand-content {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.brand-section {
+    margin-bottom: 4rem;
+}
+
+.brand-section h3 {
+    font-size: 2rem;
+    color: var(--accent-gold);
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+/* Color Palette */
+.color-palette {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+}
+
+.color-card {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 2rem;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+.color-card:hover {
+    transform: translateY(-5px);
+}
+
+.color-swatch {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin: 0 auto 1rem;
+    border: 3px solid var(--white);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.color-swatch.primary {
+    background: var(--primary-purple);
+}
+
+.color-swatch.gold {
+    background: var(--accent-gold);
+}
+
+.color-swatch.ivory {
+    background: var(--background-ivory);
+}
+
+.color-swatch.blue {
+    background: var(--secondary-blue);
+}
+
+.color-card h4 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    color: var(--accent-gold);
+}
+
+.hex-code {
+    font-family: monospace;
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 0.5rem;
+}
+
+.color-meaning {
+    font-size: 0.9rem;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* Typography Showcase */
+.typography-showcase {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 3rem;
+    border-radius: 12px;
+}
+
+.font-example {
+    margin-bottom: 2rem;
+}
+
+.cinzel-heading {
+    font-family: 'Cinzel', serif;
+    font-size: 2.5rem;
+    color: var(--accent-gold);
+    margin-bottom: 0.5rem;
+}
+
+.georgia-body {
+    font-family: Georgia, serif;
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: var(--white);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Logo Breakdown */
+.logo-breakdown {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 3rem;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 3rem;
+    border-radius: 12px;
+}
+
+.logo-display {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.crown-icon.large {
+    font-size: 4rem;
+    color: var(--accent-gold);
+}
+
+.logo-text.large {
+    font-family: 'Cinzel', serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--accent-gold);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.logo-explanation {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.symbol-meaning h4 {
+    color: var(--accent-gold);
+    margin-bottom: 0.5rem;
+    font-size: 1.2rem;
+}
+
+.symbol-meaning p {
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.6;
+}
+
+/* Responsive Design for Vision Page */
+@media (max-width: 768px) {
+    .vision-hero {
+        height: 50vh;
+        margin-top: 70px;
+    }
+    
+    .pillar-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .pillar-detail.alternate .pillar-content {
+        grid-template-columns: 1fr;
+    }
+    
+    .pillar-visual {
+        font-size: 6rem;
+    }
+    
+    .pillar-title {
+        font-size: 2rem;
+        text-align: center;
+    }
+    
+    .color-palette {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 1rem;
+    }
+    
+    .logo-breakdown {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    
+    .typography-showcase {
+        padding: 2rem;
+    }
+    
+    .cinzel-heading {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .pillar-visual {
+        font-size: 4rem;
+    }
+    
+    .pillar-title {
+        font-size: 1.8rem;
+    }
+    
+    .brand-section {
+        margin-bottom: 3rem;
+    }
+    
+    .color-card {
+        padding: 1.5rem;
+    }
+    
+    .color-swatch {
+        width: 60px;
+        height: 60px;
+    }
+}
